@@ -1,0 +1,1138 @@
+
+> visitca@0.1.0 start
+> react-scripts start
+
+(node:9829) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:9829) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(node:9829) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+Starting the development server...
+
+Compiled successfully!
+
+You can now view visitca in the browser.
+
+  Local:            http://localhost:3000/landing-page
+  On Your Network:  http://192.168.20.241:3000/landing-page
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled successfully
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Failed to compile.
+
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+ERROR in ./node_modules/react-dom/client.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/react-router-dom/dist/index.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/react/index.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/react/jsx-dev-runtime.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/react-hook-form/dist/index.esm.mjs
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+webpack compiled with 5 errors
+No issues found.
+Compiling...
+Failed to compile.
+
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+ERROR in ./node_modules/react-dom/client.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/react-router-dom/dist/index.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/react/index.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/react/jsx-dev-runtime.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/react-hook-form/dist/index.esm.mjs
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+webpack compiled with 5 errors
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Failed to compile.
+
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+ERROR in ./node_modules/react-dom/client.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/react-router-dom/dist/index.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/react/index.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/react/jsx-dev-runtime.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/react-hook-form/dist/index.esm.mjs
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+webpack compiled with 5 errors
+Files successfully emitted, waiting for typecheck results...
+Issues checking in progress...
+No issues found.
+Compiling...
+Failed to compile.
+
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+ERROR in ./src/index.tsx
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+    at tryPackage (node:internal/modules/cjs/loader:524:19)
+    at Module._findPath (node:internal/modules/cjs/loader:792:18)
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1405:27)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1058:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1063:22)
+    at Module._load (node:internal/modules/cjs/loader:1226:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in [eslint] Failed to load plugin 'import' declared in 'package.json » eslint-config-react-app': Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+
+webpack compiled with 2 errors
+No issues found.
+Failed to compile.
+
+Error: ENOENT: no such file or directory, open '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js'
+LOG from webpack.FileSystemInfo
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/@pmmmwh/react-refresh-webpack-plugin isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
++ 12 hidden lines
+
+ERROR in ./src/index.tsx
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: ENOENT: no such file or directory, open '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js'
+    at Object.readFileSync (node:fs:440:20)
+    at defaultLoadImpl (node:internal/modules/cjs/loader:1138:17)
+    at loadSource (node:internal/modules/cjs/loader:1787:20)
+    at Object..js (node:internal/modules/cjs/loader:1886:44)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: ENOENT: no such file or directory, open '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js'
+    at Object.readFileSync (node:fs:440:20)
+    at defaultLoadImpl (node:internal/modules/cjs/loader:1138:17)
+    at loadSource (node:internal/modules/cjs/loader:1787:20)
+    at Object..js (node:internal/modules/cjs/loader:1886:44)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in [eslint] Failed to load plugin 'import' declared in 'package.json » eslint-config-react-app': Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+
+webpack compiled with 3 errors
+No issues found.
+Failed to compile.
+
+Error: ENOENT: no such file or directory, open '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js'
+LOG from webpack.FileSystemInfo
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/@pmmmwh/react-refresh-webpack-plugin isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
++ 14 hidden lines
+
+ERROR in ./src/index.tsx
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: ENOENT: no such file or directory, open '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js'
+    at Object.readFileSync (node:fs:440:20)
+    at defaultLoadImpl (node:internal/modules/cjs/loader:1138:17)
+    at loadSource (node:internal/modules/cjs/loader:1787:20)
+    at Object..js (node:internal/modules/cjs/loader:1886:44)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: ENOENT: no such file or directory, open '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js'
+    at Object.readFileSync (node:fs:440:20)
+    at defaultLoadImpl (node:internal/modules/cjs/loader:1138:17)
+    at loadSource (node:internal/modules/cjs/loader:1787:20)
+    at Object..js (node:internal/modules/cjs/loader:1886:44)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in [eslint] Failed to load plugin 'import' declared in 'package.json » eslint-config-react-app': Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+
+webpack compiled with 3 errors
+No issues found.
+Failed to compile.
+
+Error: ENOENT: no such file or directory, open '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js'
+ERROR in ./src/index.tsx
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: ENOENT: no such file or directory, open '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js'
+    at Object.readFileSync (node:fs:440:20)
+    at defaultLoadImpl (node:internal/modules/cjs/loader:1138:17)
+    at loadSource (node:internal/modules/cjs/loader:1787:20)
+    at Object..js (node:internal/modules/cjs/loader:1886:44)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: ENOENT: no such file or directory, open '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js'
+    at Object.readFileSync (node:fs:440:20)
+    at defaultLoadImpl (node:internal/modules/cjs/loader:1138:17)
+    at loadSource (node:internal/modules/cjs/loader:1787:20)
+    at Object..js (node:internal/modules/cjs/loader:1886:44)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in [eslint] Failed to load plugin 'import' declared in 'package.json » eslint-config-react-app': Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+
+webpack compiled with 3 errors
+No issues found.
+Failed to compile.
+
+Error: ENOENT: no such file or directory, open '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js'
+ERROR in ./src/index.tsx
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: ENOENT: no such file or directory, open '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js'
+    at Object.readFileSync (node:fs:440:20)
+    at defaultLoadImpl (node:internal/modules/cjs/loader:1138:17)
+    at loadSource (node:internal/modules/cjs/loader:1787:20)
+    at Object..js (node:internal/modules/cjs/loader:1886:44)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: ENOENT: no such file or directory, open '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js'
+    at Object.readFileSync (node:fs:440:20)
+    at defaultLoadImpl (node:internal/modules/cjs/loader:1138:17)
+    at loadSource (node:internal/modules/cjs/loader:1787:20)
+    at Object..js (node:internal/modules/cjs/loader:1886:44)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in [eslint] Failed to load plugin 'import' declared in 'package.json » eslint-config-react-app': Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+
+webpack compiled with 3 errors
+No issues found.
+Failed to compile.
+
+Error: ENOENT: no such file or directory, open '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js'
+ERROR in ./src/index.tsx
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: ENOENT: no such file or directory, open '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js'
+    at Object.readFileSync (node:fs:440:20)
+    at defaultLoadImpl (node:internal/modules/cjs/loader:1138:17)
+    at loadSource (node:internal/modules/cjs/loader:1787:20)
+    at Object..js (node:internal/modules/cjs/loader:1886:44)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in ./node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+Error: ENOENT: no such file or directory, open '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js'
+    at Object.readFileSync (node:fs:440:20)
+    at defaultLoadImpl (node:internal/modules/cjs/loader:1138:17)
+    at loadSource (node:internal/modules/cjs/loader:1787:20)
+    at Object..js (node:internal/modules/cjs/loader:1886:44)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.require (node:internal/modules/cjs/loader:1503:12)
+    at require (node:internal/modules/helpers:152:16)
+
+ERROR in [eslint] Failed to load plugin 'import' declared in 'package.json » eslint-config-react-app': Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+
+webpack compiled with 3 errors
+No issues found.
+Compiling...
+Failed to compile.
+
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ERROR in main
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Error: Child compilation failed:
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ModuleNotFoundError: Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:2029:28
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:960:13
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:10:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:361:22
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:9:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:546:22
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:178:10
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:778:23
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:1270:5
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/neo-async/async.js:2830:7
+
+1 ERROR in child compilations (Use 'stats.children: true' resp. '--stats-children' for more details)
+webpack compiled with 6 errors
+No issues found.
+Failed to compile.
+
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ERROR in main
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Error: Child compilation failed:
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ModuleNotFoundError: Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:2029:28
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:960:13
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:10:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:361:22
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:9:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:546:22
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:178:10
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:778:23
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:1270:5
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/neo-async/async.js:2830:7
+
+webpack compiled with 5 errors
+No issues found.
+Compiling...
+Failed to compile.
+
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in main
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Error: Child compilation failed:
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ModuleNotFoundError: Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:2029:28
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:960:13
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:10:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:361:22
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:9:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:546:22
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:182:10
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:778:23
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:1270:5
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/neo-async/async.js:2830:7
+
+1 ERROR in child compilations (Use 'stats.children: true' resp. '--stats-children' for more details)
+webpack compiled with 6 errors
+No issues found.
+Compiling...
+Failed to compile.
+
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+LOG from webpack.FileSystemInfo
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/source-map-loader isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/@pmmmwh/react-refresh-webpack-plugin isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
++ 18 hidden lines
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in main
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Error: Child compilation failed:
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ModuleNotFoundError: Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:2029:28
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:960:13
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:10:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:361:22
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:9:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:546:22
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:178:10
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:778:23
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:1270:5
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/neo-async/async.js:2830:7
+
+1 ERROR in child compilations (Use 'stats.children: true' resp. '--stats-children' for more details)
+webpack compiled with 6 errors
+No issues found.
+Compiling...
+Failed to compile.
+
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+LOG from webpack.FileSystemInfo
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/source-map-loader isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
++ 13 hidden lines
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in main
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Error: Child compilation failed:
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ModuleNotFoundError: Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:2029:28
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:960:13
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:10:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:361:22
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:9:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:546:22
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:178:10
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:778:23
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:1270:5
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/neo-async/async.js:2830:7
+
+webpack compiled with 5 errors
+No issues found.
+Compiling...
+Failed to compile.
+
+Module not found: Error: /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/@pmmmwh/react-refresh-webpack-plugin/package.json (directory description file): Error: No file content
+ERROR in Module not found: Error: /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/@pmmmwh/react-refresh-webpack-plugin/package.json (directory description file): Error: No file content
+
+ERROR in main
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Error: Child compilation failed:
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ModuleNotFoundError: Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:2029:28
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:960:13
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:10:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:361:22
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:9:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:546:22
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:178:10
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:778:23
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:1270:5
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/neo-async/async.js:2830:7
+
+webpack compiled with 5 errors
+Compiling...
+No issues found.
+Failed to compile.
+
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in main
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Error: Child compilation failed:
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ModuleNotFoundError: Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:2029:28
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:960:13
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:10:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:361:22
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:9:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:546:22
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:178:10
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:778:23
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:1270:5
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/neo-async/async.js:2830:7
+
+webpack compiled with 5 errors
+No issues found.
+Compiling...
+Failed to compile.
+
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+LOG from webpack.FileSystemInfo
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
++ 13 hidden lines
+
+ERROR in ./src/index.tsx
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:49:19)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:178:10)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:189:18
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:53:2)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at runLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:398:2)
+    at NormalModule._doBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1014:3)
+
+ERROR in ./node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:49:19)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at runLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:398:2)
+    at NormalModule._doBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1014:3)
+    at NormalModule.build (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1252:15)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1556:12
+    at NormalModule.needBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1589:32)
+    at Compilation._buildModule (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1537:10)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/util/AsyncQueue.js:341:10
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in [eslint] Failed to load plugin 'import' declared in 'package.json » eslint-config-react-app': Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+
+ERROR in Error: Child compilation failed:
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ModuleNotFoundError: Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:2029:28
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:960:13
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:10:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:361:22
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:9:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:546:22
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:178:10
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:778:23
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:1270:5
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/neo-async/async.js:2830:7
+
+webpack compiled with 6 errors
+Compiling...
+No issues found.
+Failed to compile.
+
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+LOG from webpack.FileSystemInfo
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
++ 13 hidden lines
+
+ERROR in ./src/index.tsx
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:49:19)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:178:10)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:189:18
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:53:2)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at runLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:398:2)
+    at NormalModule._doBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1014:3)
+
+ERROR in ./node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:49:19)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at runLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:398:2)
+    at NormalModule._doBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1014:3)
+    at NormalModule.build (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1252:15)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1556:12
+    at NormalModule.needBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1592:26)
+    at Compilation._buildModule (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1537:10)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/util/AsyncQueue.js:341:10
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in [eslint] Failed to load plugin 'import' declared in 'package.json » eslint-config-react-app': Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+
+ERROR in Error: Child compilation failed:
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ModuleNotFoundError: Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:2029:28
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:960:13
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:10:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:361:22
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:9:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:546:22
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:178:10
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:778:23
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:1270:5
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/neo-async/async.js:2830:7
+
+webpack compiled with 6 errors
+Compiling...
+No issues found.
+Failed to compile.
+
+Module not found: Error: /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/source-map-loader/package.json (directory description file): Error: No file content
+LOG from webpack.FileSystemInfo
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
++ 14 hidden lines
+
+ERROR in main
+Module not found: Error: /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/source-map-loader/package.json (directory description file): Error: No file content
+
+ERROR in Module not found: Error: /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/source-map-loader/package.json (directory description file): Error: No file content
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Error: Child compilation failed:
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ModuleNotFoundError: Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:2029:28
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:960:13
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:10:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:361:22
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:9:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:546:22
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:178:10
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:778:23
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:1270:5
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/neo-async/async.js:2830:7
+
+webpack compiled with 5 errors
+No issues found.
+Compiling...
+Failed to compile.
+
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in main
+Module not found: SyntaxError: /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/source-map-loader/package.json (directory description file): SyntaxError: Expected double-quoted property name in JSON at position 2048 (line 65 column 5)
+
+ERROR in Module not found: SyntaxError: /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/source-map-loader/package.json (directory description file): SyntaxError: Expected double-quoted property name in JSON at position 2048 (line 65 column 5)
+
+ERROR in Error: Child compilation failed:
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ModuleNotFoundError: Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:2029:28
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:960:13
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:10:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:361:22
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:9:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:546:22
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:178:10
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:778:23
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:1270:5
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/neo-async/async.js:2830:7
+
+webpack compiled with 5 errors
+Compiling...
+No issues found.
+Failed to compile.
+
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+ERROR in ./src/index.tsx
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:49:19)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:178:10)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:189:18
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:53:2)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at runLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:398:2)
+    at NormalModule._doBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1014:3)
+
+ERROR in ./node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:49:19)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at runLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:398:2)
+    at NormalModule._doBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1014:3)
+    at NormalModule.build (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1252:15)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1556:12
+    at NormalModule.needBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1592:26)
+    at Compilation._buildModule (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1537:10)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/util/AsyncQueue.js:341:10
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in [eslint] Failed to load plugin 'import' declared in 'package.json » eslint-config-react-app': Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+
+ERROR in Error: Child compilation failed:
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ModuleNotFoundError: Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:2029:28
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:960:13
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:10:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:361:22
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:9:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:546:22
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:178:10
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:778:23
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:1270:5
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/neo-async/async.js:2830:7
+
+webpack compiled with 6 errors
+Compiling...
+No issues found.
+Failed to compile.
+
+Module not found: Error: /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/package.json (directory description file): Error: No file content
+ERROR in main
+Module not found: Error: /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/package.json (directory description file): Error: No file content
+
+ERROR in Module not found: Error: /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/package.json (directory description file): Error: No file content
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Error: Child compilation failed:
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ModuleNotFoundError: Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:2029:28
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:960:13
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:10:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:361:22
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:9:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:546:22
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:178:10
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:778:23
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:1270:5
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/neo-async/async.js:2830:7
+
+webpack compiled with 5 errors
+Compiling...
+No issues found.
+Failed to compile.
+
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in main
+Module not found: SyntaxError: /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/package.json (directory description file): SyntaxError: Unterminated string in JSON at position 1024 (line 41 column 7)
+
+ERROR in Module not found: SyntaxError: /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/package.json (directory description file): SyntaxError: Unterminated string in JSON at position 1024 (line 41 column 7)
+
+ERROR in Error: Child compilation failed:
+Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+ModuleNotFoundError: Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin/lib/loader.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:2029:28
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:960:13
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:10:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:361:22
+    at eval (eval at create (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/tapable/lib/HookCodeFactory.js:31:10), <anonymous>:9:1)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:546:22
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:178:10
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:778:23
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModuleFactory.js:1270:5
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/neo-async/async.js:2830:7
+
+webpack compiled with 5 errors
+Compiling...
+No issues found.
+Failed to compile.
+
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+LOG from webpack.FileSystemInfo
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/html-webpack-plugin isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
++ 14 hidden lines
+
+ERROR in ./src/index.tsx
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:49:19)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:178:10)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:189:18
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:53:2)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at runLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:398:2)
+    at NormalModule._doBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1014:3)
+
+ERROR in ./node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:49:19)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at runLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:398:2)
+    at NormalModule._doBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1014:3)
+    at NormalModule.build (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1252:15)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1556:12
+    at NormalModule.needBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1592:26)
+    at Compilation._buildModule (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1537:10)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/util/AsyncQueue.js:341:10
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in [eslint] Failed to load plugin 'import' declared in 'package.json » eslint-config-react-app': Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+
+webpack compiled with 5 errors
+Compiling...
+No issues found.
+Failed to compile.
+
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+LOG from webpack.FileSystemInfo
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
++ 16 hidden lines
+
+ERROR in ./src/index.tsx
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:49:19)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:178:10)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:189:18
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:53:2)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at runLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:398:2)
+    at NormalModule._doBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1014:3)
+
+ERROR in ./node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:49:19)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at runLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:398:2)
+    at NormalModule._doBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1014:3)
+    at NormalModule.build (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1252:15)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1556:12
+    at NormalModule.needBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1592:26)
+    at Compilation._buildModule (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1537:10)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/util/AsyncQueue.js:341:10
+
+ERROR in ./node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:49:19)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at runLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:398:2)
+    at NormalModule._doBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1014:3)
+    at NormalModule.build (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1252:15)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1556:12
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1624:23
+    at invalid (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/FileSystemInfo.js:2803:5)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/FileSystemInfo.js:3265:8
+
+ERROR in Module not found: Error: Can't resolve '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/hot/dev-server.js' in '/home/vitaliy/Project/2025/landing-page/landing-page'
+
+ERROR in [eslint] Failed to load plugin 'import' declared in 'package.json » eslint-config-react-app': Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+
+webpack compiled with 5 errors
+No issues found.
+Compiling...
+Failed to compile.
+
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+LOG from webpack.FileSystemInfo
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack-dev-server isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
+<w> Managed item /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack isn't a directory or doesn't contain a package.json (see snapshot.managedPaths option)
++ 16 hidden lines
+
+ERROR in ./src/index.tsx
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:49:19)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:178:10)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:189:18
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:53:2)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at runLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:398:2)
+    at NormalModule._doBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1014:3)
+
+ERROR in ./node_modules/@pmmmwh/react-refresh-webpack-plugin/client/ReactRefreshEntry.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:49:19)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at runLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:398:2)
+    at NormalModule._doBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1014:3)
+    at NormalModule.build (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1252:15)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1556:12
+    at NormalModule.needBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1592:26)
+    at Compilation._buildModule (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1537:10)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/util/AsyncQueue.js:341:10
+
+ERROR in ./node_modules/webpack-dev-server/client/index.js?protocol=ws%3A&hostname=0.0.0.0&port=3000&pathname=%2Fws&logging=none&overlay=%7B%22errors%22%3Atrue%2C%22warnings%22%3Afalse%7D&reconnect=10&hot=true&live-reload=true
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:49:19)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at runLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:398:2)
+    at NormalModule._doBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1014:3)
+    at NormalModule.build (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1252:15)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1556:12
+    at NormalModule.needBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1592:26)
+    at Compilation._buildModule (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1537:10)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/util/AsyncQueue.js:341:10
+
+ERROR in ./node_modules/webpack/hot/dev-server.js
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+LoaderRunnerError: Module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/babel-loader/lib/index.js' is not a loader (must have normal or pitch function)
+    at handleResult (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:49:19)
+    at loadLoader (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/loadLoader.js:35:10)
+    at iteratePitchingLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:182:2)
+    at runLoaders (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/loader-runner/lib/LoaderRunner.js:398:2)
+    at NormalModule._doBuild (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1014:3)
+    at NormalModule.build (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1252:15)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/Compilation.js:1556:12
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/NormalModule.js:1624:23
+    at invalid (/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/FileSystemInfo.js:2803:5)
+    at /home/vitaliy/Project/2025/landing-page/landing-page/node_modules/webpack/lib/FileSystemInfo.js:3265:8
+
+ERROR in [eslint] Failed to load plugin 'import' declared in 'package.json » eslint-config-react-app': Cannot find module '/home/vitaliy/Project/2025/landing-page/landing-page/node_modules/semver/index.js'. Please verify that the package.json has a valid "main" entry
+
+webpack compiled with 5 errors
+No issues found.
