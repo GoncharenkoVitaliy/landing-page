@@ -3,6 +3,7 @@ import styles from "./Navbar.module.css";
 import MenuBurger from "../UI/BurgerMenu/MenuBurger";
 import MyA from "../UI/MyA/MyA";
 import { Link, Outlet } from "react-router-dom";
+import logoImage from "../images/photo-001.jpeg";
 
 export default function Navbar() {
   const [menu, setMenu] = useState(false);
@@ -15,7 +16,7 @@ export default function Navbar() {
     <nav className={styles.navbar}>
       <div className={styles.logo}>
         <div className={styles.logo_image}>
-          <img alt="" src={require("../images/photo-001.jpeg")} />
+          <img alt="" src={logoImage} />
         </div>
         <p className={styles.magic}>Frontend Magic</p>
       </div>
